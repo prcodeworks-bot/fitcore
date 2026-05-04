@@ -1,0 +1,5 @@
+| Caso                 | Resultado                |
+| -------------------- | ------------------------ |
+| Paga antes de vencer | suma desde vencimiento   |
+| Paga el mismo día    | suma desde vencimiento ✅ |
+| Paga vencido         | suma desde hoy           |
